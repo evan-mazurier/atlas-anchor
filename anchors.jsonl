@@ -78,3 +78,5 @@
 {"day":"2026-11-28","lines":1610,"last_hash":"98d11e795b6fd0c59857be979db907c90ccce91ffdc3e0a68683d9eed6afb117","anchored_at":"2026-11-28T21:00:02+01:00","head":true}
 {"day":"2026-11-28","lines":1650,"last_hash":"2e4649fc253ea14e15adf7a4c0ae8c412c09282bbe955dbf7b338e991723c2dd","anchored_at":"2026-11-29T21:00:01+01:00"}
 {"day":"2026-11-29","lines":662,"last_hash":"868d1e2669d934dc94c9e48c9a1c3842e8cc274795c5cb0cb396e4d95887ed34","anchored_at":"2026-11-29T21:00:01+01:00","head":true}
+{"day":"2026-11-29","lines":662,"last_hash":"868d1e2669d934dc94c9e48c9a1c3842e8cc274795c5cb0cb396e4d95887ed34","anchored_at":"2026-11-30T23:31:02+01:00"}
+{"day":"2026-11-30","lines":3260,"last_hash":"6a9e8d704da914262d5a3ea0c31e1dd4946d6177271fea79e87254c322d7d022","anchored_at":"2026-11-30T23:31:02+01:00","head":true}
